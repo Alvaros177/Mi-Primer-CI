@@ -43,8 +43,7 @@ function createApp(repository) {
   app.use((err, req, res, next) =>
     res.status(err.status || 500).json({ error: err.status ? err.message : 'Error interno' }),
   );
-  const nombre ="Pepe"; 
+  const nombre = 'Pepe';
   return app;
-
 }
 module.exports = { createApp };
