@@ -45,5 +45,6 @@ function createApp(repository) {
   );
   const nombre = 'Pepe';
   return app;
+  const variableSinUsar= "123";
 }
 module.exports = { createApp };
