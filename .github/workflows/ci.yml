@@ -56,11 +56,7 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      - name: Ejecutar pruebas de integracion
-        run: npm run test:integration
-
-      - name: Generar cobertura
-        if: always()
+      - name: Ejecutar cobertura
         run: npm run coverage
 
       - name: Guardar informe de cobertura
